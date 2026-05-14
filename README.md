@@ -4,7 +4,7 @@ Add your options, spin the wheel, and let chance pick one — no more endless de
 ---
 
 ## Live Demo
-_Coming soon_
+https://decision-maker-seven-phi.vercel.app/
 
 ---
 
